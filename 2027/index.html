@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Programa anual de prevenção odontológica STOP 2027.">
+<title>Garanta seu sorriso de 2027 | Programa STOP</title>
+<style>
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1a2b6b;
+  background: #f4f6f9;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% 4rem, #e6f1ff, transparent 34rem), #f4f6f9;
+}
+main {
+  width: min(100% - 2rem, 55rem);
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  text-align: center;
+}
+.brand {
+  color: #1559ad;
+  font-family: ui-monospace, monospace;
+  margin: 0 0 1.1rem;
+  font-size: .875rem;
+  font-weight: 750;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(2.35rem, 7vw, 5rem);
+  font-weight: 850;
+  letter-spacing: -.065em;
+  line-height: .97;
+  text-wrap: balance;
+}
+h1 span { display: inline-block; background: linear-gradient(transparent 58%, #bfdcff 58% 92%, transparent 92%); }
+.subtitle { margin: 1rem 0 1.6rem; color: #374775; }
+.sales { width: min(100%, 20rem); margin-inline: auto; }
+.video {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background: linear-gradient(155deg, #167de6, #1a2b6b);
+  color: #fff;
+  box-shadow: 0 14px 38px #1a2b6b25;
+}
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.signup-copy { margin: 1rem 0 0; line-height: 1.45; }
+.actions { display: grid; gap: .65rem; margin-top: 1.15rem; }
+.action {
+  display: grid;
+  place-items: center;
+  min-height: 3.25rem;
+  padding: .75rem 1rem;
+  border: 1px solid #157343;
+  border-radius: .75rem;
+  background: #157343;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+.action:hover { background: #105d36; }
+.benefits {
+  width: min(100%, 36rem);
+  margin: 3rem auto 0;
+  padding: clamp(1.125rem, 4vw, 2rem);
+  border: 1px solid #dce5f1;
+  border-radius: 1.25rem;
+  background: #fff;
+}
+.benefits h2 { margin: 0; font-size: clamp(1.2rem, 4vw, 1.6rem); }
+.benefits ul { padding-inline-start: 1.4rem; text-align: left; line-height: 1.5; }
+.benefits li + li { margin-top: .45rem; }
+.benefits li::marker { color: #157343; }
+.benefits .gift { margin-top: 1.25rem; font-weight: 700; }
+.questions { margin: 1.5rem 0 0; font-weight: 700; }
+.action:focus-visible { outline: 3px solid #167de6; outline-offset: 4px; }
+@media (max-width: 36rem) {
+  main { padding-block: 1.75rem 2.5rem; }
+  h1 { font-size: clamp(1.9rem, 8.5vw, 3rem); }
+  .subtitle { margin-bottom: 1.25rem; }
+  .action { min-height: 3.25rem; padding-inline: .625rem; }
+  .benefits { margin-top: 2.25rem; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand">Programa STOP</p>
+    <h1>GARANTA SEU <span>SORRISO DE 2027</span></h1>
+    <p class="subtitle">Por tempo limitado</p>
+  </header>
+  <section class="sales" aria-label="Programa anual de prevenção">
+    <div class="video">
+      <iframe
+        src="https://player.vimeo.com/video/1249977777?autopause=0&amp;player_id=0&amp;app_id=58479"
+        allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        title="Conheça o Programa STOP 2027"
+        loading="lazy"
+        allowfullscreen
+      ></iframe>
+    </div>
+    <p class="signup-copy">Assine agora tocando em um dos botões abaixo:</p>
+    <div class="actions">
+      <a class="action" href="https://mpago.li/1aVrQ7a">ASSINAR PLANO INDIVIDUAL</a>
+      <a class="action" href="https://mpago.li/2tD2Jxn">ASSINAR PLANO CASAL ❤️</a>
+      <a class="action" href="https://mpago.li/2ChSVWs">ASSINAR PLANO TRIPLO 👨‍👩‍👦</a>
+    </div>
+  </section>
+  <section class="benefits" aria-labelledby="benefits-title">
+    <h2 id="benefits-title">BENEFÍCIOS DO PROGRAMA STOP 2027:</h2>
+    <ul>
+      <li>Consultas de urgência sem custo</li>
+      <li>Radiografias digitais sem custo</li>
+      <li>Garantia de lesões de cárie</li>
+      <li>Valor diferenciado em todos os outros procedimentos do consultório</li>
+      <li>Kit de Higiene oral a cada vinda</li>
+      <li class="gift">Presente surpresa (logo após assinar o programa)</li>
+    </ul>
+  </section>
+  <p class="questions">Surgiu alguma dúvida? Fale com a Jô</p>
+</main>
+</body>
+</html>
